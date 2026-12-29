@@ -2,6 +2,8 @@
 
 An interactive Streamlit app to see what a 3×3 kernel does to an image, down to the arithmetic of a single pixel. The filtering is written with NumPy, without OpenCV.
 
+Live app: https://kernel-lab.streamlit.app/
+
 ![Kernel Lab showing a custom left-edge kernel](screenshot.png)
 
 ## Features
