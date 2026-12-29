@@ -64,7 +64,7 @@ Subtracting the two cancels the even terms, giving the central difference:
 
 Differences amplify noise, so Prewitt and Sobel also average across the other direction.
 
-### Prewitt: equal-weight smoothing
+### Prewitt edge detection
 
 ```math
 \tfrac{1}{3}\begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}
@@ -72,7 +72,7 @@ Differences amplify noise, so Prewitt and Sobel also average across the other di
 = \tfrac{1}{6}\begin{bmatrix} -1 & 0 & 1 \\ -1 & 0 & 1 \\ -1 & 0 & 1 \end{bmatrix}
 ```
 
-### Sobel: centre-weighted smoothing
+### Sobel edge detection
 
 ```math
 \tfrac{1}{4}\begin{bmatrix} 1 \\ 2 \\ 1 \end{bmatrix}
@@ -83,9 +83,8 @@ Differences amplify noise, so Prewitt and Sobel also average across the other di
 The Y kernels are the transposes of the X kernels. The gradient strength and direction are:
 
 ```math
-|\nabla I| = \sqrt{G_x^2 + G_y^2}, \qquad \theta = \operatorname{atan2}(G_y, G_x)
+|\nabla I| = \sqrt{G_x^2 + G_y^2}, \qquad \theta = \mathrm{atan2}(G_y, G_x)
 ```
-
 (The app shows G_x and G_y separately; it does not combine them.)
 
 ### Laplacian: second derivative
